@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ft">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="turn">
+      <UniqueIdentifier>{c5ef396f-42c9-40d2-8d8c-a289925acebd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="nat">
+      <UniqueIdentifier>{e1423c58-90cd-44db-9eaf-34b84063a010}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="nd_file.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_ft_api.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_rf.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_sf.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_ft_util.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_aq.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_acceptor.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="turn\protocol.c">
+      <Filter>turn</Filter>
+    </ClCompile>
+    <ClCompile Include="turn\util_crypto.c">
+      <Filter>turn</Filter>
+    </ClCompile>
+    <ClCompile Include="turn\util_net.c">
+      <Filter>turn</Filter>
+    </ClCompile>
+    <ClCompile Include="turn\util_sys.c">
+      <Filter>turn</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_md5.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_turn.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_nat.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_stun.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_socket.c">
+      <Filter>ft</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_nat_api.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_sha1.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_hmac_sha1.c">
+      <Filter>nat</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="nd_file.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_ft_api.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_rf.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_sf.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_ft_util.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_ft_common_def.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_aq.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_acceptor.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\config.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\list.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\protocol.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\turn.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\util_crypto.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\util_net.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="turn\util_sys.h">
+      <Filter>turn</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_md5.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_turn.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_nat.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_nat_def.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_stun.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_socket.h">
+      <Filter>ft</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_nat_api.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_sha1.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_hmac_sha1.h">
+      <Filter>nat</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

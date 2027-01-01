@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D16B1894-2FF7-47ED-8316-B59122D56DF1}</ProjectGuid>
+    <RootNamespace>qtp</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>12.0.30501.0</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>../lib/</OutDir>
+    <IntDir>../build/$(ProjectName)/$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>../lib64/</OutDir>
+    <IntDir>../build64/$(ProjectName)/$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)64_d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>../lib/</OutDir>
+    <IntDir>../build/$(ProjectName)/$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>../lib64/</OutDir>
+    <IntDir>../build64/$(ProjectName)/$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)64</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./nd_core;./;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader />
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)_d.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>./nd_core;./;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)64_d.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <AdditionalIncludeDirectories>./nd_core;./;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader />
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4819;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>MinSpace</Optimization>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <AdditionalIncludeDirectories>./nd_core;./;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4819</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)64.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="nd_core\nd_crc32.c" />
+    <ClCompile Include="nd_core\nd_heap.c" />
+    <ClCompile Include="nd_core\nd_kvlist.c" />
+    <ClCompile Include="nd_core\nd_log.c" />
+    <ClCompile Include="nd_core\nd_md5.c" />
+    <ClCompile Include="nd_core\nd_minmax.c" />
+    <ClCompile Include="nd_core\nd_mutex.c" />
+    <ClCompile Include="nd_core\nd_pool.c" />
+    <ClCompile Include="nd_core\nd_rbtree.c" />
+    <ClCompile Include="nd_core\nd_string.c" />
+    <ClCompile Include="nd_core\nd_thread.c" />
+    <ClCompile Include="nd_core\nd_time.c" />
+    <ClCompile Include="nd_core\nd_timerqueue.c" />
+    <ClCompile Include="nd_core\nd_wheel.c" />
+    <ClCompile Include="protocol\qtp_alloc.c" />
+    <ClCompile Include="protocol\qtp_api.c" />
+    <ClCompile Include="protocol\qtp_cc_bbr.c" />
+    <ClCompile Include="protocol\qtp_cc_bbr2.c" />
+    <ClCompile Include="protocol\qtp_cc_fixrate.c" />
+    <ClCompile Include="protocol\qtp_channel.c" />
+    <ClCompile Include="protocol\qtp_channel_qeudp.c" />
+    <ClCompile Include="protocol\qtp_endpoint.c" />
+    <ClCompile Include="protocol\qtp_epid.c" />
+    <ClCompile Include="protocol\qtp_evld_qevent.c" />
+    <ClCompile Include="protocol\qtp_fdtable.c" />
+    <ClCompile Include="protocol\qtp_evld.c" />
+    <ClCompile Include="protocol\qtp_evld_select.c" />
+    <ClCompile Include="protocol\qtp_fec_decoder.c" />
+    <ClCompile Include="protocol\qtp_fec_encoder.c" />
+    <ClCompile Include="protocol\qtp_global.c" />
+    <ClCompile Include="protocol\qtp_ins.c" />
+    <ClCompile Include="protocol\qtp_ins_xudp.c" />
+    <ClCompile Include="protocol\qtp_log.c" />
+    <ClCompile Include="protocol\qtp_notify.c" />
+    <ClCompile Include="protocol\qtp_packet.c" />
+    <ClCompile Include="protocol\qtp_protocol.c" />
+    <ClCompile Include="protocol\qtp_queue.c" />
+    <ClCompile Include="protocol\qtp_channel_udp.c" />
+    <ClCompile Include="protocol\qtp_socket_udp.c" />
+    <ClCompile Include="protocol\qtp_tools.c" />
+    <ClCompile Include="protocol\qtp_xpoll.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="nd_core\nd_core.h" />
+    <ClInclude Include="nd_core\nd_crc32.h" />
+    <ClInclude Include="nd_core\nd_err.h" />
+    <ClInclude Include="nd_core\nd_heap.h" />
+    <ClInclude Include="nd_core\nd_kvlist.h" />
+    <ClInclude Include="nd_core\nd_log.h" />
+    <ClInclude Include="nd_core\nd_md5.h" />
+    <ClInclude Include="nd_core\nd_minmax.h" />
+    <ClInclude Include="nd_core\nd_mutex.h" />
+    <ClInclude Include="nd_core\nd_pool.h" />
+    <ClInclude Include="nd_core\nd_queue.h" />
+    <ClInclude Include="nd_core\nd_rbtree.h" />
+    <ClInclude Include="nd_core\nd_string.h" />
+    <ClInclude Include="nd_core\nd_thread.h" />
+    <ClInclude Include="nd_core\nd_time.h" />
+    <ClInclude Include="nd_core\nd_timernode.h" />
+    <ClInclude Include="nd_core\nd_timerqueue.h" />
+    <ClInclude Include="nd_core\nd_wheel.h" />
+    <ClInclude Include="nd_core\nd_typedef.h" />
+    <ClInclude Include="protocol\qtp_alloc.h" />
+    <ClInclude Include="protocol\qtp_api.h" />
+    <ClInclude Include="protocol\qtp_cc.h" />
+    <ClInclude Include="protocol\qtp_cc_bbr.h" />
+    <ClInclude Include="protocol\qtp_cc_bbr2.h" />
+    <ClInclude Include="protocol\qtp_cc_fixrate.h" />
+    <ClInclude Include="protocol\qtp_channel.h" />
+    <ClInclude Include="protocol\qtp_channel_qeudp.h" />
+    <ClInclude Include="protocol\qtp_common_def.h" />
+    <ClInclude Include="protocol\qtp_endpoint.h" />
+    <ClInclude Include="protocol\qtp_epid.h" />
+    <ClInclude Include="protocol\qtp_evld_qevent.h" />
+    <ClInclude Include="protocol\qtp_fdtable.h" />
+    <ClInclude Include="protocol\qtp_event.h" />
+    <ClInclude Include="protocol\qtp_evld.h" />
+    <ClInclude Include="protocol\qtp_evld_select.h" />
+    <ClInclude Include="protocol\qtp_fec_decoder.h" />
+    <ClInclude Include="protocol\qtp_fec_def.h" />
+    <ClInclude Include="protocol\qtp_fec_encoder.h" />
+    <ClInclude Include="protocol\qtp_global.h" />
+    <ClInclude Include="protocol\qtp_ins.h" />
+    <ClInclude Include="protocol\qtp_ins_xudp.h" />
+    <ClInclude Include="protocol\qtp_log.h" />
+    <ClInclude Include="protocol\qtp_notify.h" />
+    <ClInclude Include="protocol\qtp_packet.h" />
+    <ClInclude Include="protocol\qtp_pre_build.h" />
+    <ClInclude Include="protocol\qtp_protocol.h" />
+    <ClInclude Include="protocol\qtp_queue.h" />
+    <ClInclude Include="protocol\qtp_channel_udp.h" />
+    <ClInclude Include="protocol\qtp_socket_udp.h" />
+    <ClInclude Include="protocol\qtp_tools.h" />
+    <ClInclude Include="protocol\qtp_xpoll.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

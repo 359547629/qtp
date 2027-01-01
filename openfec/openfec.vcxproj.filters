@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="lib_advanced">
+      <UniqueIdentifier>{7dfbbd0b-efea-47fa-83a6-961b1f6cf747}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib_common">
+      <UniqueIdentifier>{e2cd86fb-dd75-4291-8705-f33b01d60355}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib_stable">
+      <UniqueIdentifier>{3ce7abb6-09ca-4a19-814f-742b245ff5a5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_codec_profile.h">
+      <Filter>lib_advanced</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff.h">
+      <Filter>lib_advanced</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_api.h">
+      <Filter>lib_advanced</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_includes.h">
+      <Filter>lib_advanced</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_includes.h">
+      <Filter>lib_advanced</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_cb.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_debug.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_mem.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_openfec_api.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_openfec_profile.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_rand.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\of_types.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_create_pchk.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_linear_binary_code.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_symbol.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_decoding.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_tool.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\it_decoding\of_it_decoding.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_hamming_weight.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_convert.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_dense.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_sparse.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_tools.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_common\statistics\of_statistics.h">
+      <Filter>lib_common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_codec_profile.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_api.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_includes.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_4.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_8.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\of_galois_field_code.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_codec_profile.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_api.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_includes.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_codec_profile.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_includes.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_api.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity_api.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity_includes.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_codec_profile.h">
+      <Filter>lib_stable</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_api.c">
+      <Filter>lib_advanced</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\of_mem.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\of_openfec_api.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\of_rand.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\of_create_pchk.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\of_symbol.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_decoding.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_tool.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\it_decoding\of_it_decoding.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_hamming_weight.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_convert.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_dense.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_sparse.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_tools.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_common\statistics\of_statistics.c">
+      <Filter>lib_common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_api.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_4.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_8.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\of_galois_field_code.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_api.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_api.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_pchk.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib_stable\2d_parity_matrix\of_2d_parity_api.c">
+      <Filter>lib_stable</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

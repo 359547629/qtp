@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="nd_core">
+      <UniqueIdentifier>{1af0c184-0be2-42e4-a20a-820ba03972b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="protocol">
+      <UniqueIdentifier>{65615b0e-ac05-47a2-a4f7-03bab892f1df}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="nd_core\nd_heap.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_mutex.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_pool.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_rbtree.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_thread.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_time.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_minmax.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_endpoint.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_packet.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_protocol.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_queue.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_log.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_log.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_alloc.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_channel.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_channel_udp.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_evld_select.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_socket_udp.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_global.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_kvlist.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_string.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_evld.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_api.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_ins.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_ins_xudp.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_epid.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_notify.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_fdtable.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_cc_bbr.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_xpoll.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_tools.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_evld_qevent.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_channel_qeudp.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_cc_fixrate.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_cc_bbr2.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_fec_encoder.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="protocol\qtp_fec_decoder.c">
+      <Filter>protocol</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_timerqueue.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_wheel.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_md5.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+    <ClCompile Include="nd_core\nd_crc32.c">
+      <Filter>nd_core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="nd_core\nd_core.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_err.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_heap.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_mutex.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_pool.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_queue.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_rbtree.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_thread.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_time.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_typedef.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_minmax.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_endpoint.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_packet.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_protocol.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_queue.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_log.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_log.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_common_def.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_alloc.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_channel.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_pre_build.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_evld.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_channel_udp.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_evld_select.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_event.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_socket_udp.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_global.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_kvlist.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_string.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_api.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_ins.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_ins_xudp.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_epid.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_notify.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_fdtable.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_cc.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_cc_bbr.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_xpoll.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_tools.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_evld_qevent.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_channel_qeudp.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_cc_fixrate.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_cc_bbr2.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_fec_def.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_fec_encoder.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="protocol\qtp_fec_decoder.h">
+      <Filter>protocol</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_timernode.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_timerqueue.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_wheel.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_md5.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+    <ClInclude Include="nd_core\nd_crc32.h">
+      <Filter>nd_core</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+</Project>

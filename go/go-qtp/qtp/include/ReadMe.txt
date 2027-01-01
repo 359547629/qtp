@@ -1,0 +1,1 @@
+该文件夹下放置qtp v2的头文件qtp_api.h和qtp_common_def.h

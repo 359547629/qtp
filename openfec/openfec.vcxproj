@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3D9752F6-2EE1-46E9-AC54-9B71C8FF375C}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>openfec</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>../lib/</OutDir>
+    <IntDir>../build/$(ProjectName)/$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)_d</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TargetName>$(ProjectName)64_d</TargetName>
+    <OutDir>../lib64/</OutDir>
+    <IntDir>../build64/$(ProjectName)/$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>../lib/</OutDir>
+    <IntDir>../build/$(ProjectName)/$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>../lib64/</OutDir>
+    <IntDir>../build64/$(ProjectName)/$(Configuration)\</IntDir>
+    <TargetName>$(ProjectName)64</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)_d.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)64_d.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MinSpace</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <Optimization>MinSpace</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>NDEBUG;_LIB;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <OutputFile>$(OutDir)$(ProjectName)64.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_codec_profile.h" />
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff.h" />
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_api.h" />
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_includes.h" />
+    <ClInclude Include="src\lib_advanced\ldpc_from_file\of_ldpc_includes.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_hamming_weight.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_convert.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_dense.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_sparse.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_tools.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\it_decoding\of_it_decoding.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_decoding.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_tool.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_create_pchk.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_linear_binary_code.h" />
+    <ClInclude Include="src\lib_common\linear_binary_codes_utils\of_symbol.h" />
+    <ClInclude Include="src\lib_common\of_cb.h" />
+    <ClInclude Include="src\lib_common\of_debug.h" />
+    <ClInclude Include="src\lib_common\of_mem.h" />
+    <ClInclude Include="src\lib_common\of_openfec_api.h" />
+    <ClInclude Include="src\lib_common\of_openfec_profile.h" />
+    <ClInclude Include="src\lib_common\of_rand.h" />
+    <ClInclude Include="src\lib_common\of_types.h" />
+    <ClInclude Include="src\lib_common\statistics\of_statistics.h" />
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity.h" />
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity_api.h" />
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_2d_parity_includes.h" />
+    <ClInclude Include="src\lib_stable\2d_parity_matrix\of_codec_profile.h" />
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_codec_profile.h" />
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_includes.h" />
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase.h" />
+    <ClInclude Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_api.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_codec_profile.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_api.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_includes.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_4.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_8.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\of_galois_field_code.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_codec_profile.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_api.h" />
+    <ClInclude Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_includes.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\lib_advanced\ldpc_from_file\of_ldpc_ff_api.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_hamming_weight.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_convert.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_dense.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_matrix_sparse.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\binary_matrix\of_tools.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\it_decoding\of_it_decoding.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_decoding.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\ml_decoding\of_ml_tool.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\of_create_pchk.c" />
+    <ClCompile Include="src\lib_common\linear_binary_codes_utils\of_symbol.c" />
+    <ClCompile Include="src\lib_common\of_mem.c" />
+    <ClCompile Include="src\lib_common\of_openfec_api.c" />
+    <ClCompile Include="src\lib_common\of_rand.c" />
+    <ClCompile Include="src\lib_common\statistics\of_statistics.c" />
+    <ClCompile Include="src\lib_stable\2d_parity_matrix\of_2d_parity_api.c" />
+    <ClCompile Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_api.c" />
+    <ClCompile Include="src\lib_stable\ldpc_staircase\of_ldpc_staircase_pchk.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_8\of_reed-solomon_gf_2_8_api.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_4.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\algebra_2_8.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\galois_field_codes_utils\of_galois_field_code.c" />
+    <ClCompile Include="src\lib_stable\reed-solomon_gf_2_m\of_reed-solomon_gf_2_m_api.c" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
