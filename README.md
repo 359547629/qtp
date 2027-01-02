@@ -17,8 +17,8 @@ email: 359547629@qq.com
 - **包合并（Merge）**：减少小包开销
 - **0-RTT** 与不可靠数据支持
 - **精细连接管理**：Handshake / BYE / RESET，支持 linger 与 close_wait
-- **多平台**：Linux / Windows
-- **事件驱动**：支持 select / epoll / IOCP 等
+- **多平台**：Linux / Windows / iOS / Android
+- **事件驱动**：支持 select / qevent 等
 - **API 风格**：接近 socket（Instance → Channel → Endpoint）
 - **Go 绑定**
 
