@@ -7,6 +7,24 @@
 作者：Fan Tao Tao  
 email: 359547629@qq.com
 
+## 定位
+
+QTP 是一套**完整的可靠 UDP 网络库**，而不是单一的传输算法实现。
+
+它提供了从连接管理、事件驱动、拥塞控制到 FEC 的完整能力，并已在实际项目中验证：
+
+- 点对点文件传输
+- 远程桌面
+- 音视频实时传输
+- IM 信令
+
+支持平台包括 Linux、Windows、iOS、Android 及各类 Pad 设备，适合对延迟和弱网有要求、同时又需要可控集成成本的场景。
+
+相比之下：
+
+- **KCP** 更轻量，但功能相对基础，工程落地时通常需要额外补齐较多能力
+- **QUIC** 功能全面，但实现复杂、体积和依赖较重，在部分移动端实时场景中集成成本较高
+
 ## 核心特性
 
 - **可靠性**：序列号 + ACK、快速重传、RTO 重传，支持多种重传模式
@@ -16,7 +34,7 @@ email: 359547629@qq.com
 - **包合并（Merge）**：减少小包开销
 - **0-RTT** 与不可靠数据支持
 - **精细连接管理**：Handshake / BYE / RESET，支持 linger 与 close_wait
-- **多平台**：Linux / Windows / iOS / Android
+- **多平台**：Linux / Windows / iOS / Android（含各类 Pad）
 - **事件驱动**：支持 select / qevent 等
 - **API 风格**：接近 socket（Instance → Channel → Endpoint）
 - **Go 绑定**
